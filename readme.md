@@ -40,6 +40,7 @@ Tools for setting up a company, banking, and legal compliance for international 
 
 - [Stripe Atlas](https://stripe.com/atlas) — One-click US Delaware C-Corp registration with EIN, Stripe account, and Mercury bank setup. $500 one-time. The most popular path for Chinese founders incorporating in the US.
 - [Firstbase.io](https://firstbase.io) — US LLC/C-Corp registration with broader country support than Stripe Atlas, plus annual compliance services.
+- [LLCformation.cc](https://llcformation.cc/zh/meiguo-llc-zhuce-feiyong) - Chinese-language guide comparing US LLC state filing and ongoing costs, with official sources.
 - [doola](https://www.doola.com) — Affordable US LLC registration with annual tax filing and compliance.
 
 ### Digital Banking
