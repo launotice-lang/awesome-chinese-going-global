@@ -139,6 +139,7 @@ Tools for receiving money from international platforms (Amazon, Walmart, TikTok 
 - [1688.com](https://www.1688.com) — Alibaba Group's domestic B2B wholesale platform. Largest source pool of Chinese factories — used by virtually every cross-border seller for sourcing.
 - [Pinduoduo Source (拼多多源头)](https://m.pinduoduo.com) — Pinduoduo's factory direct sourcing for very low-cost manufacturing.
 - [Global Sources Trade Shows](https://www.globalsources.com/exhibitions) — In-person sourcing in Hong Kong/Asia.
+- [CNSourceKit](https://cnsourcekit.com) — Free browser-based 1688 landed-cost, currency-spread, and sourcing-link tools for cross-border sellers.
 
 ---
 
