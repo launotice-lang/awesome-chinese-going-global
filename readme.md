@@ -253,6 +253,7 @@ Tools for legitimate multi-account operations (Amazon stores, ad accounts, socia
 
 ## Market Intelligence
 
+- [Altworthy](https://altworthy.com/) — Check who owns competing software, where each provider is based and which plans are free before entering a new market.
 - [Similarweb](https://www.similarweb.com) — Industry-standard for website traffic and market intelligence. NYSE-listed.
 - [SimilarWeb Mobile](https://www.similarweb.com/apps) — App store and mobile traffic analytics.
 - [SensorTower](https://sensortower.com) — Mobile app market intelligence, deeper than Similarweb for app-specific data.
